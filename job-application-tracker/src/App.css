@@ -1,0 +1,163 @@
+/* Header */
+
+.header {
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+.header h1 {
+  margin: 0;
+  color: #2c3e50;
+  font-size: 28px;
+}
+
+.header p {
+  color: #666;
+  font-size: 14px;
+}
+
+/* Page background */
+
+body {
+  margin: 0;
+  padding: 0;
+  background: linear-gradient(135deg, #eef2f3, #dfe9f3);
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Main container */
+
+.container {
+  width: 700px;
+  margin: 40px auto;
+  padding: 20px;
+}
+
+/* Title */
+
+h1 {
+  text-align: center;
+  color: #333;
+  margin-bottom: 25px;
+}
+
+/* Form */
+
+.form-title {
+  margin-bottom: 15px;
+  color: #333;
+}
+
+form {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0px 3px 8px rgba(0, 0, 0, 0.1);
+  margin-bottom: 20px;
+}
+
+form button {
+  margin-top: 10px;
+}
+
+/* Inputs */
+
+input,
+select {
+  width: 100%;
+  padding: 10px;
+  margin: 8px 0;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  box-sizing: border-box;
+}
+
+/* Buttons */
+
+button {
+  background-color: #4CAF50;
+  color: white;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #45a049;
+}
+
+/* Delete button */
+
+.delete-btn {
+  background-color: #e74c3c;
+}
+
+.delete-btn:hover {
+  background-color: #c0392b;
+}
+
+/* Job cards */
+
+.job-card {
+  background: white;
+  border-radius: 10px;
+  padding: 15px;
+  margin: 12px 0;
+  box-shadow: 0px 3px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* Search + filter */
+
+.search-filter {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.search-filter button {
+  background-color: #3498db;
+}
+
+.search-filter button:hover {
+  background-color: #2980b9;
+}
+
+/* Stats cards */
+
+.stats-container {
+  display: flex;
+  justify-content: space-between;
+  margin: 20px 0;
+}
+
+.stats-card {
+  flex: 1;
+  margin: 5px;
+  padding: 15px;
+  text-align: center;
+  border-radius: 8px;
+  background-color: #fed2d2;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.stats-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0px 5px 12px rgba(0, 0, 0, 0.15);
+}
+
+.applied {
+  background-color: #cce5ff;
+}
+
+.interview {
+  background-color: #ffe0b3;
+}
+
+.offer {
+  background-color: #d4edda;
+}
+
+.rejected {
+  background-color: #f64f5d;
+}
